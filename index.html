@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Pinoy Snacks</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Classic Pinoy Snacks Vendo</h1>
+
+    <div class="container">
+        <div class="snack-card">
+            <img src="images/humpy-dumpy.jpg" alt="humpy-dumpy Sweet Corn Chips">
+            <h2>Humpty Dumpty</h2>
+            <p class="price">Price: ₱15.00</p>
+            <form id="humpy-dumpy-form">
+                <input type="hidden" name="snack" value="humpy-dumpy">
+                <input type="hidden" name="price" value="15">
+                <div class="form-group">
+                    <label for="humpy-dumpy-quantity">Quantity:</label>
+                    <input type="number" id="humpy-dumpy-quantity" name="quantity" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="humpy-dumpy-cash">Cash:</label>
+                    <input type="number" id="humpy-dumpy-cash" name="cash" min="0" step="0.01" required>
+                </div>
+                <button type="submit">Buy</button>
+            </form>
+            <div class="response" id="humpy-dumpy-response"></div>
+        </div>
+
+        <div class="snack-card">
+            <img src="images/sweet-corn.jpg" alt="sweet-corn Bubble Gum">
+            <h2>Sweet Corn</h2>
+            <p class="price">Price: ₱5.00</p>
+            <form id="sweet-corn-form">
+                <input type="hidden" name="snack" value="sweet-corn">
+                <input type="hidden" name="price" value="5">
+                <div class="form-group">
+                    <label for="sweet-corn-quantity">Quantity:</label>
+                    <input type="number" id="sweet-corn-quantity" name="quantity" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="sweet-corn-cash">Cash:</label>
+                    <input type="number" id="sweet-corn-cash" name="cash" min="0" step="0.01" required>
+                </div>
+                <button type="submit">Buy</button>
+            </form>
+            <div class="response" id="sweet-corn-response"></div>
+        </div>
+
+        <div class="snack-card">
+            <img src="images/chick-boy.jpg" alt="chick-boy">
+            <h2>Chick Boy</h2>
+            <p class="price">Price: ₱10.00</p>
+            <form id="chick-boy-form">
+                <input type="hidden" name="snack" value="chick-boy">
+                <input type="hidden" name="price" value="10">
+                <div class="form-group">
+                    <label for="chick-boy-quantity">Quantity:</label>
+                    <input type="number" id="chick-boy-quantity" name="quantity" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="chick-boy-cash">Cash:</label>
+                    <input type="number" id="chick-boy-cash" name="cash" min="0" step="0.01" required>
+                </div>
+                <button type="submit">Buy</button>
+            </form>
+            <div class="response" id="chick-boy-response"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
